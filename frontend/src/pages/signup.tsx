@@ -52,9 +52,11 @@ const Register = () => {
           </div>
         </div>
           </div>
+      <Link to="/timetable">
         <button className="w-full bg-linear-to-r from-indigo-600 to-purple-500 text-white font-semibold py-3 rounded-xl hover:from-indigo-700 hover:to-purple-600 transition-all duration-300 shadow-md hover:shadow-lg">
           Sign Up
         </button>
+      </Link>
                 </form>
 
                       <div className="mt-6 text-center">
